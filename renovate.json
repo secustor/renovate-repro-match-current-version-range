@@ -14,7 +14,7 @@
       "description": "Should match v2.40.0, because it is below 2.41.0",
       "matchPackageNames": ["cli/cli"],
       "matchCurrentVersion": "<2.41.0",
-      "addLabels": ["below-2.41.0"]
+      "groupName": "below-2.41.0"
     }
   ]
 }
