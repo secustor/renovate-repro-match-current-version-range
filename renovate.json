@@ -1,0 +1,20 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/^versions\\.env$/"],
+      "matchStrings": [
+        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\n\\S+=(?<currentValue>\\S+)"
+      ]
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Should match v2.40.0, because it is below 2.41.0",
+      "matchPackageNames": ["cli/cli"],
+      "matchCurrentVersion": "<2.41.0",
+      "addLabels": ["below-2.41.0"]
+    }
+  ]
+}
